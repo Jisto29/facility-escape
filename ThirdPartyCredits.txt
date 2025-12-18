@@ -1,0 +1,18 @@
+Player armature, camera, scripts for player movement- Starter Assets - ThirdPerson by Unity technologies
+https://assetstore.unity.com/packages/essentials/starter-assets-thirdperson-updates-in-new-charactercontroller-pa-196526
+
+Bg music - Horror Atmosphere LITE by Black Leaf Studios
+https://assetstore.unity.com/packages/audio/ambient/horror-atmosphere-lite-227561
+
+hangar prefabs, props, street lights, containers - Military Base Pack by Teacup interactive
+https://assetstore.unity.com/packages/3d/environments/military-base-pack-326310
+
+skeleton guard prefab - Mini Simple characters by João Baltieri
+https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/mini-simple-characters-skeleton-free-demo-262897
+
+Key Prefab - Rust Key by Aleksn09
+https://assetstore.unity.com/packages/3d/props/rust-key-167590
+
+Doors, windows, mini containers - Sci-Fi Styled Modular Pack by Karboosx
+https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913
+
